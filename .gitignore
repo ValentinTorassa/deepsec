@@ -13,3 +13,6 @@ linear-*
 plans/
 .pnpm-store/
 .env*
+
+# Generated records for local environment files can retain credential values.
+.deepsec/data/*/files/**/.env*.json
